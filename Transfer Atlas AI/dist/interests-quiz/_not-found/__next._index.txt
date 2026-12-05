@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[31161,[],""]
+3:I[54749,[],""]
+:HL["/interests-quiz/_next/static/css/dc46b0626318f114.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,800&family=Figtree:wght@400..700&display=swap","style"]
+0:{"buildId":"aNdTl4FcWkbJWYIk4JUq6","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/interests-quiz/_next/static/css/dc46b0626318f114.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,800&family=Figtree:wght@400..700&display=swap"}]]}],["$","body",null,{"className":"__className_3ba40b","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]]}]]}],"loading":null,"isPartial":false}

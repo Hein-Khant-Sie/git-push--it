@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "section": {
+    "id": "interests",
+    "navigationLabel": "Majors",
+    "href": "#interests",
+    "eyebrow": "Interest explorer",
+    "title": "What draws you in?",
+    "description": "Choose activities you enjoy. Majors that share more of your interests appear first.",
+    "interestGroupLabel": "Activities you enjoy",
+    "actions": [
+      {
+        "label": "Take the interests quiz",
+        "href": "/interests-quiz/"
+      },
+      {
+        "label": "Browse all majors",
+        "href": "#major-catalog"
+      }
+    ]
+  },
+  "interests": [
+    {
+      "id": "build",
+      "name": "Build & invent",
+      "icon": "tools",
+      "color": "#966538"
+    },
+    {
+      "id": "create",
+      "name": "Create & design",
+      "icon": "pen",
+      "color": "#96526b"
+    },
+    {
+      "id": "investigate",
+      "name": "Investigate & analyze",
+      "icon": "atom",
+      "color": "#49687f"
+    },
+    {
+      "id": "care",
+      "name": "Care & support",
+      "icon": "heart",
+      "color": "#956052"
+    },
+    {
+      "id": "organize",
+      "name": "Lead & organize",
+      "icon": "chart",
+      "color": "#665d87"
+    },
+    {
+      "id": "environment",
+      "name": "Work with nature",
+      "icon": "leaf",
+      "color": "#467355"
+    }
+  ],
+  "featuredMajors": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "icon": "code",
+      "tags": [
+        "build",
+        "investigate"
+      ],
+      "description": "Design algorithms, write software, and investigate how computers solve problems.",
+      "activity": "Write a small program that automates a task you do every week.",
+      "detailsHref": "#major/computer-science",
+      "matchHref": "#match/Computer%20Science"
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "icon": "pen",
+      "tags": [
+        "create"
+      ],
+      "description": "Use type, images, and layout to communicate an idea to a particular audience.",
+      "activity": "Create a poster for a campus event, then test whether a friend can find the essentials.",
+      "detailsHref": "#major/graphic-design",
+      "matchHref": "#match/Graphic%20Design"
+    },
+    {
+      "id": "nursing",
+      "name": "Nursing",
+      "icon": "heart",
+      "tags": [
+        "care",
+        "investigate"
+      ],
+      "description": "Study patient care, health assessment, and the science behind clinical decisions.",
+      "activity": "Explore a nursing program’s clinical sequence and the science courses that lead into it.",
+      "detailsHref": "#major/nursing",
+      "matchHref": "#match/Nursing"
+    },
+    {
+      "id": "psychology",
+      "name": "Psychology",
+      "icon": "mind",
+      "tags": [
+        "investigate",
+        "care"
+      ],
+      "description": "Explore how people think, learn, and act through observation and research.",
+      "activity": "Choose a question about learning and sketch a study that could help answer it.",
+      "detailsHref": "#major/psychology",
+      "matchHref": "#match/Psychology"
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "icon": "arch",
+      "tags": [
+        "build",
+        "create"
+      ],
+      "description": "Plan spaces and explore how structure, materials, and human needs shape a building.",
+      "activity": "Sketch a new layout for a shared campus space and explain who it would help.",
+      "detailsHref": "#major/architecture",
+      "matchHref": "#match/Architecture"
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "icon": "leaf",
+      "tags": [
+        "investigate",
+        "environment"
+      ],
+      "description": "Investigate living systems, from cells and genes to organisms and ecosystems.",
+      "activity": "Observe a small habitat and map the relationships among the organisms you find.",
+      "detailsHref": "#major/biology",
+      "matchHref": "#match/Biology"
+    },
+    {
+      "id": "business",
+      "name": "Business Administration",
+      "icon": "case",
+      "tags": [
+        "organize"
+      ],
+      "description": "Study how organizations make decisions about people, money, and operations.",
+      "activity": "Plan a student event with a budget, a timeline, and clear responsibilities.",
+      "detailsHref": "#major/business",
+      "matchHref": "#match/Business%20Administration"
+    },
+    {
+      "id": "mechanical-engineering",
+      "name": "Mechanical Engineering",
+      "icon": "tools",
+      "tags": [
+        "build",
+        "investigate"
+      ],
+      "description": "Use physics and design to understand and build machines and mechanical systems.",
+      "activity": "Take a familiar mechanism apart on paper and diagram how its pieces move.",
+      "detailsHref": "#major/mechanical-engineering",
+      "matchHref": "#match/Mechanical%20Engineering"
+    },
+    {
+      "id": "fine-arts",
+      "name": "Fine Arts",
+      "icon": "palette",
+      "tags": [
+        "create"
+      ],
+      "description": "Develop a studio practice through making, critique, and experimentation with materials.",
+      "activity": "Produce three studies of the same subject using different materials.",
+      "detailsHref": "#major/fine-arts",
+      "matchHref": "#match/Fine%20Arts"
+    },
+    {
+      "id": "environmental-science",
+      "name": "Environmental Science",
+      "icon": "globe",
+      "tags": [
+        "environment",
+        "investigate"
+      ],
+      "description": "Study ecosystems, human impacts, and ways to measure environmental change.",
+      "activity": "Map a local environmental question and identify data you would need to study it.",
+      "detailsHref": "#major/environmental-science",
+      "matchHref": "#match/Environmental%20Science"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "icon": "book",
+      "tags": [
+        "care",
+        "organize"
+      ],
+      "description": "Explore learning, teaching, and the design of classroom experiences.",
+      "activity": "Teach someone a new skill and ask which part of the explanation helped most.",
+      "detailsHref": "#major/education",
+      "matchHref": "#match/Education"
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "icon": "chart",
+      "tags": [
+        "investigate",
+        "build"
+      ],
+      "description": "Use statistics and programming to find patterns and communicate findings from data.",
+      "activity": "Chart a public dataset and write one question that your chart helps answer.",
+      "detailsHref": "#major/data-science",
+      "matchHref": "#match/Data%20Science"
+    },
+    {
+      "id": "film",
+      "name": "Film & Media",
+      "icon": "film",
+      "tags": [
+        "create",
+        "organize"
+      ],
+      "description": "Develop stories through moving images, sound, editing, and collaborative production.",
+      "activity": "Storyboard a one-minute scene and film two different versions of its ending.",
+      "detailsHref": "#major/film",
+      "matchHref": "#match/Film%20%26%20Media"
+    },
+    {
+      "id": "public-health",
+      "name": "Public Health",
+      "icon": "heart",
+      "tags": [
+        "care",
+        "environment"
+      ],
+      "description": "Study patterns of health in communities and design approaches to prevention.",
+      "activity": "Choose a campus health question and outline how you would gather community input.",
+      "detailsHref": "#major/public-health",
+      "matchHref": "#match/Public%20Health"
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "icon": "chart",
+      "tags": [
+        "investigate",
+        "organize"
+      ],
+      "description": "Explore how people and institutions make choices when resources are limited.",
+      "activity": "Investigate how a change in transit prices could affect a student budget.",
+      "detailsHref": "#major/economics",
+      "matchHref": "#match/Economics"
+    },
+    {
+      "id": "urban-planning",
+      "name": "Urban Planning",
+      "icon": "map",
+      "tags": [
+        "environment",
+        "organize",
+        "create"
+      ],
+      "description": "Investigate how transportation, public space, and housing shape communities.",
+      "activity": "Walk a neighborhood and draw a map of the places that are easiest to reach.",
+      "detailsHref": "#major/urban-planning",
+      "matchHref": "#match/Urban%20Planning"
+    },
+    {
+      "id": "social-work",
+      "name": "Social Work",
+      "icon": "people",
+      "tags": [
+        "care"
+      ],
+      "description": "Study how individuals, families, and communities connect with support and resources.",
+      "activity": "Map the services available to a new student at your community college.",
+      "detailsHref": "#major/social-work",
+      "matchHref": "#match/Social%20Work"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "icon": "atom",
+      "tags": [
+        "investigate"
+      ],
+      "description": "Examine the composition, structure, and reactions of matter.",
+      "activity": "Pick an everyday material and research which chemical properties make it useful.",
+      "detailsHref": "#major/chemistry",
+      "matchHref": "#match/Chemistry"
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "icon": "chat",
+      "tags": [
+        "create",
+        "organize"
+      ],
+      "description": "Study how people develop messages and how different audiences interpret them.",
+      "activity": "Explain the same topic to two audiences and compare what you changed.",
+      "detailsHref": "#major/communication",
+      "matchHref": "#match/Communication"
+    },
+    {
+      "id": "civil-engineering",
+      "name": "Civil Engineering",
+      "icon": "arch",
+      "tags": [
+        "build",
+        "environment"
+      ],
+      "description": "Explore the design of infrastructure such as bridges, water systems, and transportation networks.",
+      "activity": "Sketch how rainwater moves through a local street after a storm.",
+      "detailsHref": "#major/civil-engineering",
+      "matchHref": "#match/Civil%20Engineering"
+    }
+  ]
+}
