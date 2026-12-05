@@ -1,0 +1,37 @@
+.student-ai {
+  margin: 18px 0 22px;
+  padding: clamp(14px, 2vw, 22px);
+  border: 1px solid #b9cbbf;
+  border-radius: 14px;
+  background: #f5f8f4;
+  color: var(--ink, #19382e);
+  font: 1rem/1.5 var(--sans, system-ui);
+  overflow-wrap: anywhere;
+}
+.student-ai h3 { margin: 0 0 6px; font: 600 1.5rem/1.2 var(--serif, Georgia); }
+.student-ai h4, .student-ai h5 { margin: 0 0 5px; font-size: 1.0625rem; }
+.student-ai p { margin: 5px 0 10px; }
+.student-ai .student-ai-muted { color: #465d51; font-size: .875rem; }
+.student-ai-controls, .student-ai-grid, .student-ai-course {
+  display: flex; flex-wrap: wrap; align-items: end; gap: 8px 12px;
+}
+.student-ai-controls > label, .student-ai-grid > label, .student-ai-course > label { flex: 1 1 145px; }
+.student-ai-field { display: grid; gap: 4px; margin: 6px 0; font-size: .875rem; font-weight: 600; min-width: 0; }
+.student-ai-field input {
+  box-sizing: border-box; width: 100%; min-width: 0; min-height: 42px; padding: 7px 9px;
+  border: 1px solid #aabaae; border-radius: 7px; color: inherit; font: inherit;
+}
+.student-ai .student-ai-button { min-height: 42px; margin: 6px 0; }
+.student-ai .student-ai-primary:not(:disabled) { background: #244d3b; border-color: #244d3b; color: white; }
+.student-ai .student-ai-button:disabled { opacity: .6; cursor: default; }
+.student-ai-academics, .student-ai-output { border-top: 1px solid #d3ded5; margin-top: 12px; padding-top: 10px; }
+.student-ai summary { cursor: pointer; font-weight: 650; }
+.student-ai-status { color: #3e584b; }
+.student-ai-status:empty, .student-ai [hidden] { display: none; }
+.student-ai-list, .student-ai-records { margin: 6px 0; padding-left: 1.45rem; }
+.student-ai-item { margin: 8px 0; padding: 10px; border: 1px solid #d3ded5; border-radius: 9px; background: white; }
+.student-ai-sources { list-style: none; padding: 0; font-size: .875rem; }
+.student-ai-sources li { margin: 4px 0; }
+.student-ai-course { margin: 10px 0; padding: 8px; border: 1px solid #d3ded5; border-radius: 8px; }
+
+.student-ai-controls > label:first-child { flex-basis: 205px; }
