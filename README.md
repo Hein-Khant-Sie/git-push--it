@@ -47,3 +47,7 @@ Use `required` for a hard constraint and `preferred` for a factor that affects r
 The fit score measures alignment with the student's preferences. Evidence coverage measures how much of the requested preference weight could be scored. Program and admissions coverage varies by campus. Use results to guide research and confirm current requirements with the school.
 
 To rerank after verifying new facts, pass the updated catalog to `rank_transfers(student, catalog=updated_catalog)`. The function runs locally and makes no network requests.
+
+## Transfer Atlas website
+
+The [Transfer Atlas site and local setup guide](transfer-atlas/README.md) include the browser-based college matcher, interests quiz, and bundled SQLite catalogs.
